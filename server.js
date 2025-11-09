@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 3000;
 
 // Cache configuration
 const cache = new Map();
-const CACHE_DURATION = 30 * 60 * 1000; // 30 minutes in milliseconds
+const CACHE_DURATION = 2 * 60 * 1000; // 2 minutes cache
 
 // Rate limiting for safety
 const requestCounts = new Map();
